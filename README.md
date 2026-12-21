@@ -2,11 +2,12 @@
 
 ```text
 portfolio/
-├── fonts/              # Шрифты
-├── images/             # Изображения и графические материалы
-├── portfolio-audit/    # Материалы проверки портфолио
+├── fonts/              # Локальные шрифты в формате WOFF2
+├── images/             # Изображения в формате WebP
 ├── index.html          # Главная страница
-├── style.css           # Стили сайта
+├── reset.css           # Сброс и нормализация стилей
+├── style.css           # Основные стили сайта
 ├── script.js           # JavaScript
+├── favicon.ico         # Иконка сайта
 └── README.md           # Описание проекта
 ```
