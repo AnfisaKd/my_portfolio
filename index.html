@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -8,16 +9,18 @@
 
 <meta property="og:title" content="Анфиса — портфолио">
 <meta property="og:description" content="Мои работы, навыки и проекты в области дизайна и программирования.">
-<meta property="og:image" content="https://ТВОЙ-ДОМЕН/images/my-photo.jpg">
+<meta property="og:image" content="https://ТВОЙ-ДОМЕН/images/my-photo.webp">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Marck+Script&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reset.css">
+<link rel="stylesheet" href="style.css">
 
-  <link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
 </head>
+
 <body>
 <div id="top"></div>
+
 <header>
   <a href="#top" class="logo">На главную</a>
   <nav aria-label="Основная навигация">
@@ -26,145 +29,153 @@
     <a href="#contact">контакты</a>
   </nav>
 </header>
+
 <main>
+
 <!-- ============ HERO ============ -->
 <section class="hero">
   <div class="hero-inner">
-    <div class="hero-photo">
-    <img src="images/my-photo.jpg" alt="Моя фотография">
+
+    <div class="hero-photo" data-aos="fade-right">
+      <img src="images/my-photo.webp" alt="Моя фотография">
     </div>
-    <div class="about">
+
+    <div class="about" data-aos="fade-left">
       <h1>Обо мне</h1>
       <p>Меня зовут Анфиса — я студентка РГПУ им. А. И. Герцена, обучаюсь на направлении «Информационные технологии в дизайне».</p>
       <p>Мне близко творчество во всех его проявлениях: от визуального дизайна до цифровых решений.</p>
     </div>
+
   </div>
 </section>
 
 <!-- ============ SKILLS ============ -->
 <section class="skills" id="skills">
-  <h2 class="skills-title">навыки</h2>
+
+  <h2 class="skills-title" data-aos="fade-up">навыки</h2>
 
   <div class="cards">
-    <!-- Карточка 1: Программирование -->
-    <div class="card">
-        <div class="icon">
-            <svg viewBox="0 0 32 32" width="88" height="88" shape-rendering="crispEdges">
-                <g fill="#3a3a3a">
-                    <rect x="5" y="3" width="22" height="18"/>
-                    <rect x="7" y="5" width="18" height="14" fill="#e8e2c8"/>
-                    <rect x="10" y="9" width="2" height="2"/>
-                    <rect x="8" y="11" width="2" height="2"/>
-                    <rect x="10" y="13" width="2" height="2"/>
-                    <rect x="15" y="9" width="2" height="2"/>
-                    <rect x="17" y="11" width="2" height="2"/>
-                    <rect x="15" y="13" width="2" height="2"/>
-                    <rect x="3" y="22" width="26" height="4"/>
-                    <rect x="7" y="23" width="2" height="1" fill="#e8e2c8"/>
-                    <rect x="11" y="23" width="2" height="1" fill="#e8e2c8"/>
-                    <rect x="15" y="23" width="2" height="1" fill="#e8e2c8"/>
-                    <rect x="19" y="23" width="2" height="1" fill="#e8e2c8"/>
-                    <rect x="12" y="26" width="8" height="2"/>
-                </g>
-            </svg>
-        </div>
 
-        <div class="player">
-            <h3>программирование</h3>
-            <div class="player-controls">
-                <span class="heart">♡</span>
-                <svg width="14" height="10" viewBox="0 0 14 10"><polygon points="6,0 6,10 0,5" fill="#1a1a18"/><rect x="6" y="0" width="2" height="10" fill="#1a1a18"/></svg>
-                <svg width="10" height="12" viewBox="0 0 10 12"><polygon points="0,0 10,6 0,12" fill="#1a1a18"/></svg>
-                <svg width="14" height="10" viewBox="0 0 14 10"><polygon points="8,0 8,10 14,5" fill="#1a1a18"/><rect x="6" y="0" width="2" height="10" fill="#1a1a18"/></svg>
-            </div>
-            <div class="progress">
-                <span class="triangle">◀</span>
-                <div class="bar">
-                    <div class="bar-fill" style="width: 55%"></div>
-                </div>
-                <span class="speaker">🔈</span>
-            </div>
+    <!-- Карточка 1: Программирование -->
+    <div class="card" data-aos="fade-up" data-aos-delay="0">
+      <div class="icon">
+        <svg viewBox="0 0 32 32" width="88" height="88" shape-rendering="crispEdges">
+          <g fill="#3a3a3a">
+            <rect x="5" y="3" width="22" height="18"/>
+            <rect x="7" y="5" width="18" height="14" fill="#e8e2c8"/>
+            <rect x="10" y="9" width="2" height="2"/>
+            <rect x="8" y="11" width="2" height="2"/>
+            <rect x="10" y="13" width="2" height="2"/>
+            <rect x="15" y="9" width="2" height="2"/>
+            <rect x="17" y="11" width="2" height="2"/>
+            <rect x="15" y="13" width="2" height="2"/>
+            <rect x="3" y="22" width="26" height="4"/>
+            <rect x="7" y="23" width="2" height="1" fill="#e8e2c8"/>
+            <rect x="11" y="23" width="2" height="1" fill="#e8e2c8"/>
+            <rect x="15" y="23" width="2" height="1" fill="#e8e2c8"/>
+            <rect x="19" y="23" width="2" height="1" fill="#e8e2c8"/>
+            <rect x="12" y="26" width="8" height="2"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="player">
+        <h3>программирование</h3>
+        <div class="player-controls">
+          <span class="heart">♡</span>
+          <svg width="14" height="10" viewBox="0 0 14 10"><polygon points="6,0 6,10 0,5" fill="#1a1a18"/><rect x="6" y="0" width="2" height="10" fill="#1a1a18"/></svg>
+          <svg width="10" height="12" viewBox="0 0 10 12"><polygon points="0,0 10,6 0,12" fill="#1a1a18"/></svg>
+          <svg width="14" height="10" viewBox="0 0 14 10"><polygon points="8,0 8,10 14,5" fill="#1a1a18"/><rect x="6" y="0" width="2" height="10" fill="#1a1a18"/></svg>
         </div>
+        <div class="progress">
+          <span class="triangle">◀</span>
+          <div class="bar">
+            <div class="bar-fill" style="width: 55%"></div>
+          </div>
+          <span class="speaker">🔈</span>
+        </div>
+      </div>
     </div>
 
     <!-- Карточка 2: Рисунок -->
-    <div class="card">
-        <div class="icon">
-            <svg viewBox="0 0 32 32" width="88" height="88" shape-rendering="crispEdges">
-                <g fill="#3a3a3a">
-                    <path d="M7 23 L21 9 L25 13 L11 27 L6 28 Z"/>
-                    <path d="M10 20 L21 9 L23 11 L12 22 Z" fill="#e8e2c8"/>
-                    <path d="M21 9 L24 6 L28 10 L25 13 Z"/>
-                    <rect x="23" y="7" width="2" height="2" fill="#e8e2c8"/>
-                    <path d="M6 28 L7 23 L11 27 Z" fill="#e8e2c8"/>
-                    <rect x="6" y="26" width="2" height="2"/>
-                    <rect x="14" y="16" width="2" height="2" fill="#e8c5c5"/>
-                    <rect x="17" y="13" width="2" height="2" fill="#e8c5c5"/>
-                </g>
-            </svg>
-        </div>
+    <div class="card" data-aos="fade-up" data-aos-delay="150">
+      <div class="icon">
+        <svg viewBox="0 0 32 32" width="88" height="88" shape-rendering="crispEdges">
+          <g fill="#3a3a3a">
+            <path d="M7 23 L21 9 L25 13 L11 27 L6 28 Z"/>
+            <path d="M10 20 L21 9 L23 11 L12 22 Z" fill="#e8e2c8"/>
+            <path d="M21 9 L24 6 L28 10 L25 13 Z"/>
+            <rect x="23" y="7" width="2" height="2" fill="#e8e2c8"/>
+            <path d="M6 28 L7 23 L11 27 Z" fill="#e8e2c8"/>
+            <rect x="6" y="26" width="2" height="2"/>
+            <rect x="14" y="16" width="2" height="2" fill="#e8c5c5"/>
+            <rect x="17" y="13" width="2" height="2" fill="#e8c5c5"/>
+          </g>
+        </svg>
+      </div>
 
-        <div class="player">
-            <h3>рисунок</h3>
-            <div class="player-controls">
-                <span class="heart">♡</span>
-                <svg width="14" height="10" viewBox="0 0 14 10"><polygon points="6,0 6,10 0,5" fill="#1a1a18"/><rect x="6" y="0" width="2" height="10" fill="#1a1a18"/></svg>
-                <svg width="10" height="12" viewBox="0 0 10 12"><polygon points="0,0 10,6 0,12" fill="#1a1a18"/></svg>
-                <svg width="14" height="10" viewBox="0 0 14 10"><polygon points="8,0 8,10 14,5" fill="#1a1a18"/><rect x="6" y="0" width="2" height="10" fill="#1a1a18"/></svg>
-            </div>
-            <div class="progress">
-                <span class="triangle">◀</span>
-                <div class="bar">
-                    <div class="bar-fill" style="width: 70%"></div>
-                </div>
-                <span class="speaker">🔈</span>
-            </div>
+      <div class="player">
+        <h3>рисунок</h3>
+        <div class="player-controls">
+          <span class="heart">♡</span>
+          <svg width="14" height="10" viewBox="0 0 14 10"><polygon points="6,0 6,10 0,5" fill="#1a1a18"/><rect x="6" y="0" width="2" height="10" fill="#1a1a18"/></svg>
+          <svg width="10" height="12" viewBox="0 0 10 12"><polygon points="0,0 10,6 0,12" fill="#1a1a18"/></svg>
+          <svg width="14" height="10" viewBox="0 0 14 10"><polygon points="8,0 8,10 14,5" fill="#1a1a18"/><rect x="6" y="0" width="2" height="10" fill="#1a1a18"/></svg>
         </div>
+        <div class="progress">
+          <span class="triangle">◀</span>
+          <div class="bar">
+            <div class="bar-fill" style="width: 70%"></div>
+          </div>
+          <span class="speaker">🔈</span>
+        </div>
+      </div>
     </div>
 
     <!-- Карточка 3: Дизайн -->
-    <div class="card">
-        <div class="icon">
-            <svg viewBox="0 0 32 32" width="88" height="88" shape-rendering="crispEdges">
-                <g fill="#3a3a3a">
-                    <rect x="3" y="4" width="26" height="24"/>
-                    <rect x="5" y="8" width="22" height="18" fill="#e8e2c8"/>
-                    <rect x="5" y="6" width="2" height="1" fill="#e8e2c8"/>
-                    <rect x="9" y="6" width="2" height="1" fill="#e8e2c8"/>
-                    <rect x="13" y="6" width="2" height="1" fill="#e8e2c8"/>
-                    <rect x="7" y="10" width="3" height="3"/>
-                    <rect x="7" y="15" width="3" height="3"/>
-                    <rect x="7" y="20" width="3" height="3"/>
-                    <rect x="14" y="11" width="8" height="2"/>
-                    <rect x="14" y="13" width="2" height="5"/>
-                    <rect x="20" y="13" width="2" height="5"/>
-                    <rect x="14" y="18" width="8" height="2"/>
-                    <rect x="17" y="21" width="5" height="2" fill="#e8c5c5"/>
-                    <rect x="17" y="23" width="2" height="1" fill="#e8c5c5"/>
-                </g>
-            </svg>
-        </div>
+    <div class="card" data-aos="fade-up" data-aos-delay="300">
+      <div class="icon">
+        <svg viewBox="0 0 32 32" width="88" height="88" shape-rendering="crispEdges">
+          <g fill="#3a3a3a">
+            <rect x="3" y="4" width="26" height="24"/>
+            <rect x="5" y="8" width="22" height="18" fill="#e8e2c8"/>
+            <rect x="5" y="6" width="2" height="1" fill="#e8e2c8"/>
+            <rect x="9" y="6" width="2" height="1" fill="#e8e2c8"/>
+            <rect x="13" y="6" width="2" height="1" fill="#e8e2c8"/>
+            <rect x="7" y="10" width="3" height="3"/>
+            <rect x="7" y="15" width="3" height="3"/>
+            <rect x="7" y="20" width="3" height="3"/>
+            <rect x="14" y="11" width="8" height="2"/>
+            <rect x="14" y="13" width="2" height="5"/>
+            <rect x="20" y="13" width="2" height="5"/>
+            <rect x="14" y="18" width="8" height="2"/>
+            <rect x="17" y="21" width="5" height="2" fill="#e8c5c5"/>
+            <rect x="17" y="23" width="2" height="1" fill="#e8c5c5"/>
+          </g>
+        </svg>
+      </div>
 
-        <div class="player">
-            <h3>дизайн</h3>
-            <div class="player-controls">
-                <span class="heart">♡</span>
-                <svg width="14" height="10" viewBox="0 0 14 10"><polygon points="6,0 6,10 0,5" fill="#1a1a18"/><rect x="6" y="0" width="2" height="10" fill="#1a1a18"/></svg>
-                <svg width="10" height="12" viewBox="0 0 10 12"><polygon points="0,0 10,6 0,12" fill="#1a1a18"/></svg>
-                <svg width="14" height="10" viewBox="0 0 14 10"><polygon points="8,0 8,10 14,5" fill="#1a1a18"/><rect x="6" y="0" width="2" height="10" fill="#1a1a18"/></svg>
-            </div>
-            <div class="progress">
-                <span class="triangle">◀</span>
-                <div class="bar">
-                    <div class="bar-fill" style="width: 75%"></div>
-                </div>
-                <span class="speaker">🔈</span>
-            </div>
+      <div class="player">
+        <h3>дизайн</h3>
+        <div class="player-controls">
+          <span class="heart">♡</span>
+          <svg width="14" height="10" viewBox="0 0 14 10"><polygon points="6,0 6,10 0,5" fill="#1a1a18"/><rect x="6" y="0" width="2" height="10" fill="#1a1a18"/></svg>
+          <svg width="10" height="12" viewBox="0 0 10 12"><polygon points="0,0 10,6 0,12" fill="#1a1a18"/></svg>
+          <svg width="14" height="10" viewBox="0 0 14 10"><polygon points="8,0 8,10 14,5" fill="#1a1a18"/><rect x="6" y="0" width="2" height="10" fill="#1a1a18"/></svg>
         </div>
+        <div class="progress">
+          <span class="triangle">◀</span>
+          <div class="bar">
+            <div class="bar-fill" style="width: 75%"></div>
+          </div>
+          <span class="speaker">🔈</span>
+        </div>
+      </div>
     </div>
-</div>
 
-  <div class="blob-wrap">
+  </div>
+
+  <div class="blob-wrap" data-aos="fade-up">
     <div class="blob"></div>
     <ul class="blob-list">
       <li>окончила художественную школу</li>
@@ -175,37 +186,39 @@
       <li>изучала различные языки программирования, включая Python, Java, C++</li>
     </ul>
   </div>
+
 </section>
 
 <!-- ============ WORKS ============ -->
-<h2 class="works-title" id="works">РАБОТЫ</h2>
+<h2 class="works-title" id="works" data-aos="fade-up">РАБОТЫ</h2>
 
 <div class="wave-top">
-    <svg viewBox="0 0 1440 120" preserveAspectRatio="none"
-         xmlns="http://www.w3.org/2000/svg">
-        <path d="M0,60
-         C120,20 240,20 360,60
-         C480,100 600,100 720,60
-         C840,20 960,20 1080,60
-         C1200,100 1320,100 1440,60
-         L1440,120 L0,120 Z"
+  <svg viewBox="0 0 1440 120" preserveAspectRatio="none"
+       xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,60
+      C120,20 240,20 360,60
+      C480,100 600,100 720,60
+      C840,20 960,20 1080,60
+      C1200,100 1320,100 1440,60
+      L1440,120 L0,120 Z"
       fill="var(--green)"/>
-    </svg>
+  </svg>
 </div>
 
 <section class="wave-section green">
 
-  <div class="arch-grid">
+  <div class="arch-grid" data-aos="fade-up">
     <div class="arch art-1"><div class="inner">
-      <img src="images/work1.png" alt="Моя работа 1">
+      <img src="images/work1.webp" alt="Моя работа 1">
     </div></div>
     <div class="arch art-2"><div class="inner">
-      <img src="images/work2.png" alt="Моя работа 2">
+      <img src="images/work2.webp" alt="Моя работа 2">
     </div></div>
     <div class="arch art-3"><div class="inner">
-      <img src="images/work3.png" alt="Моя работа 3">
+      <img src="images/work3.webp" alt="Моя работа 3">
     </div></div>
   </div>
+
   <p class="section-label">ТРАДИЦИОННЫЙ РИСУНОК<br>И ЖИВОПИСЬ</p>
 
   <div class="wave-bottom">
@@ -217,15 +230,19 @@
 
 <!-- section 2: рисунок и спецграфика (pink) -->
 <section class="wave-section pink">
-  <div class="arch-grid arch-grid--offset">
+
+  <div class="arch-grid arch-grid--offset" data-aos="fade-up">
     <div class="arch art-4"><div class="inner">
-      <img src="images/work4.png" alt="Моя работа 4">
+      <img src="images/work4.webp" alt="Моя работа 4">
     </div></div>
     <div class="arch art-5"><div class="inner">
-      <img src="images/work5.png" alt="Моя работа 5">
+      <img src="images/work5.webp" alt="Моя работа 5">
     </div></div>
-    <div class="arch art-6"><div class="inner"><img src="images/work6.png" alt="Моя работа 6"></div></div>
+    <div class="arch art-6"><div class="inner">
+      <img src="images/work6.webp" alt="Моя работа 6">
+    </div></div>
   </div>
+
   <p class="section-label">РИСУНОК И<br>СПЕЦГРАФИКА</p>
 
   <div class="wave-bottom">
@@ -235,18 +252,21 @@
   </div>
 </section>
 
-<!-- section 3: цветоведение (beige + pink blob) -->
+<!-- section 3: цветоведение -->
 <section class="color-section">
+
   <div class="color-blob"></div>
   <p class="color-title">ЦВЕТОВЕДЕНИЕ</p>
-  <div class="arch-grid">
+
+  <div class="arch-grid" data-aos="fade-up">
     <div class="arch art-7"><div class="inner">
-      <img src="images/work7.png" alt="Моя работа 7">
+      <img src="images/work7.webp" alt="Моя работа 7">
     </div></div>
     <div class="arch art-8"><div class="inner">
-      <img src="images/work8.png" alt="Моя работа 8">
+      <img src="images/work8.webp" alt="Моя работа 8">
     </div></div>
   </div>
+
   <p class="color-title color-title--spaced" aria-hidden="true"></p>
 
   <div class="wave-bottom">
@@ -257,18 +277,21 @@
   </div>
 </section>
 
-<!-- section 4: композиция (green) -->
+<!-- section 4: композиция -->
 <section class="wave-section wave-section--green wave-section--spaced">
-  <div class="arch-grid">
+
+  <div class="arch-grid" data-aos="fade-up">
     <div class="arch art-10"><div class="inner">
-    <img src="images/work9.JPG" alt="Моя работа 9">
+      <img src="images/work9.webp" alt="Моя работа 9">
     </div></div>
     <div class="arch art-11"><div class="inner">
-      <img src="images/work10.JPG" alt="Моя работа 10"></div></div>
+      <img src="images/work10.webp" alt="Моя работа 10">
+    </div></div>
     <div class="arch art-12"><div class="inner">
-      <img src="images/work11.jpg" alt="Моя работа 11">
+      <img src="images/work11.webp" alt="Моя работа 11">
     </div></div>
   </div>
+
   <p class="section-label">КОМПОЗИЦИЯ</p>
 
   <div class="wave-bottom">
@@ -280,29 +303,48 @@
 
 <!-- ============ CONTACT ============ -->
 <section class="contact" id="contact">
-  <h2>ФОРМА СВЯЗИ</h2>
+
+  <h2 data-aos="fade-up">ФОРМА СВЯЗИ</h2>
 
   <div class="contact-inner">
-    <div class="contact-left">
+
+    <div class="contact-left" data-aos="fade-right">
       <p>Заполните эту форму чтобы связаться со мной!</p>
-      <img src="images/contact-leaves.png" alt="" class="contact-leaves">
+      <img src="images/contact-leaves.webp" alt="" class="contact-leaves">
     </div>
 
-    <form class="notebook" id="contact-form">
+    <form class="notebook" id="contact-form" data-aos="fade-left">
       <div class="field"><span class="dot"></span><input type="text" name="name" placeholder="Ваше имя" aria-label="Ваше имя" required></div>
       <div class="field"><span class="dot"></span><input type="tel" name="phone" placeholder="Телефон" aria-label="Телефон"></div>
       <div class="field"><span class="dot"></span><input type="email" name="email" placeholder="E-mail" aria-label="E-mail" required></div>
       <div class="field"><span class="dot"></span><textarea name="message" placeholder="Сообщение" aria-label="Сообщение" rows="3" required></textarea></div>
-      <div class="submit-wrap"><button type="submit">Отправить</button><p class="form-message" id="form-message" role="status" aria-live="polite"></p></div>
+      <div class="submit-wrap">
+        <button type="submit">Отправить</button>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+      </div>
     </form>
+
   </div>
 </section>
+
 </main>
+
 <!-- Окно просмотра работ -->
 <dialog class="lightbox" id="lightbox">
-    <button class="lightbox-close" aria-label="Закрыть">&times;</button>
-    <img class="lightbox-image" src="" alt="">
+  <button class="lightbox-close" aria-label="Закрыть">&times;</button>
+  <img class="lightbox-image" src="" alt="">
 </dialog>
-  <script src="script.js" defer></script>
+
+<script src="script.js" defer></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+  AOS.init({
+    duration: 800,
+    once: true,
+    offset: 100
+  });
+</script>
+
 </body>
 </html>
