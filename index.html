@@ -4,21 +4,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Анфиса — портфолио</title>
+
 <meta name="description" content="Портфолио Анфисы — студентки направления «Информационные технологии в дизайне». Здесь представлены работы по рисунку, композиции, цветоведению, дизайну и программированию.">
 
 <meta property="og:title" content="Анфиса — портфолио">
 <meta property="og:description" content="Мои работы, навыки и проекты в области дизайна и программирования.">
-<meta property="og:image" content="https://ТВОЙ-ДОМЕН/images/my-photo.webp">
+<meta property="og:image" content="https://anfisakd.github.io/my_portfolio/images/my-photo.webp">
 
 <link rel="stylesheet" href="reset.css">
 <link rel="stylesheet" href="style.css">
-
 <link rel="icon" href="favicon.ico" type="image/x-icon">
-<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
-</head>
 
+<!-- Локальное подключение AOS -->
+<link rel="stylesheet" href="libraries/aos/aos.css">
+
+</head>
 <body>
+
 <div id="top"></div>
 
 <header>
@@ -228,7 +232,7 @@
   </div>
 </section>
 
-<!-- section 2: рисунок и спецграфика (pink) -->
+<!-- section 2: рисунок и спецграфика -->
 <section class="wave-section pink">
 
   <div class="arch-grid arch-grid--offset" data-aos="fade-up">
@@ -335,9 +339,13 @@
   <img class="lightbox-image" src="" alt="">
 </dialog>
 
+<!-- Основной скрипт сайта -->
 <script src="script.js" defer></script>
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 
+<!-- Локальная библиотека AOS -->
+<script src="libraries/aos/aos.js"></script>
+
+<!-- Инициализация AOS -->
 <script>
   AOS.init({
     duration: 800,
@@ -345,6 +353,7 @@
     offset: 100
   });
 </script>
-
+<script src="libraries/gsap/gsap.min.js"></script>
+<script src="gsap-animations.js"></script>
 </body>
 </html>
